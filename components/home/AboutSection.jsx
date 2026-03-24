@@ -35,21 +35,21 @@ const teamMembers = [
     role: "Abogada · Derecho Laboral y Familia",
     description:
       "Especialista en materias laborales y de familia, con enfoque cercano, estratégico y orientado a soluciones efectivas.",
-    image: "/SOCIO.PNG",
+    image: "/SOCIO.png",
   },
   {
     name: "Camilo Ignacio Vicuña Bahamonde",
     role: "Abogado · Derecho del Deudor, Civil, Familia y Tributario",
     description:
       "Asesoría y representación en conflictos patrimoniales, defensa del deudor, materias civiles, familiares y tributarias.",
-    image: "/SOCIO.PNG",
+    image: "/SOCIO.png",
   },
   {
     name: "Maximiliano Larraín",
     role: "Asesor Jurídico · Derecho Laboral",
     description:
       "Apoyo jurídico en materias laborales, con foco en orientación, estrategia y acompañamiento del cliente.",
-    image: "/SOCIO.PNG",
+    image: "/SOCIO.png",
   },
 ];
 

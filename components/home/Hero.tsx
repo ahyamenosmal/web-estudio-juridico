@@ -101,7 +101,7 @@ export default function Hero() {
 
             <div className="relative min-h-[320px] overflow-hidden rounded-[24px] border border-[#A6A6A5]/25 bg-white shadow-[0_22px_52px_rgba(42,42,42,0.08)] sm:min-h-[390px]">
               <Image
-                src="/EQUIPO1.PNG"
+                src="/EQUIPO1.png"
                 alt="Equipo Pérez-Larraín Abogados"
                 fill
                 priority
