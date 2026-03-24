@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -7,7 +8,7 @@ export const metadata = {
   description: "Estudio jurídico especializado en asesoría legal.",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="es">
       <body className="bg-[#FAFAFA] text-[#2A2A2A]">
